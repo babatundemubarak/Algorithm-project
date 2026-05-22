@@ -1,0 +1,20 @@
+ALGORITHM sum_distinct_elements
+VAR
+    A, B : ARRAY[0..100] OF INTEGER
+    i, j, n1, n2 : INTEGER
+    sum : INTEGER
+    found : BOOLEAN
+
+BEGIN
+    sum := 0
+
+    // Read sizes
+    Read(n1)
+    Read(n2)
+
+    // Input Set A
+    FOR i FROM 0 TO n1-1 DO
+        Read(A[i])
+    END_FOR
+
+    // Input Set
